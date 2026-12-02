@@ -1,0 +1,6 @@
+# the course data is not mine to share, keep it out of git
+lake/
+*.csv
+*.parquet
+.ipynb_checkpoints/
+.DS_Store
